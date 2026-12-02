@@ -1,78 +1,484 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>lxlyx99.cn</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html, body {
-      height: 100%;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      background: #ffffff;
-      color: #1a1a1a;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .domain {
-      font-size: clamp(28px, 6vw, 48px);
-      font-weight: 300;
-      letter-spacing: 0.04em;
-      color: #111111;
-    }
-
-    .divider {
-      width: 40px;
-      height: 1px;
-      background: #d9d9d9;
-      margin: 24px 0;
-    }
-
-    .tagline {
-      font-size: clamp(14px, 2.5vw, 16px);
-      font-weight: 300;
-      letter-spacing: 0.12em;
-      color: #888888;
-    }
-
-    footer {
-      position: fixed;
-      bottom: 24px;
-      left: 0;
-      right: 0;
-      text-align: center;
-      font-size: 13px;
-      font-weight: 300;
-      letter-spacing: 0.05em;
-      color: #999999;
-      padding: 0 16px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成都门头招牌_成都灯箱制作_成都发光字制作_成都楼体亮化_成都画册印刷_成都VI设计_成都网站建设_成都活动策划_成都广告工程_成都广告公司 - 舜王广告·双桥</title>
+<link rel="canonical" href="https://www.cdswgg.cn/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="keywords" content="成都门头招牌,成都灯箱制作,成都发光字制作,成都楼体亮化,成都画册印刷,成都VI设计,成都网站建设,成都活动策划,成都广告工程,成都广告公司,成都招牌安装,成都形象墙制作,成都标识标牌,成都宣传单印刷,成都小程序开发,成都开业活动">
+<meta name="description" content="成都门头招牌、灯箱、发光字、楼体亮化、画册印刷、VI设计、网站与活动执行。现场量尺、材料写清、夜间验收；门店成华区双桥路171号，电话400-999-0004。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;600;700&display=swap">
+<style>
+:root{--night:#0a1a16;--night2:#10251f;--ivory:#f4eee2;--gold:#c9a46a;--gold2:#8a6a3a;--jade:#3e7f6c;--muted:#a9a294;--line:rgba(244,238,226,.22);--max:1320px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--night);font:400 14px/1.75 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+ul{list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:0 auto}
+.eyebrow{font:400 10px/1.6 "Cormorant Garamond","Noto Sans SC",serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.eyebrow b{font-weight:500}
+/* 顶部 */
+.hd{position:absolute;left:0;right:0;top:0;z-index:40;border-bottom:1px solid var(--line)}
+.hd-in{height:84px;display:flex;align-items:center;gap:34px}
+.logo{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.logo i{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;font-family:"Noto Serif SC",serif;font-size:19px;color:var(--gold)}
+.logo b{display:block;font-family:"Noto Serif SC",serif;font-size:21px;font-weight:600;letter-spacing:.1em;line-height:1;color:var(--ivory)}
+.logo span{display:block;font:400 9px/1.4 "Cormorant Garamond",serif;letter-spacing:.24em;color:#b8b0a0;margin-top:5px}
+.nav{display:flex;gap:18px;align-items:center;margin-left:auto;font-size:11px;white-space:nowrap}
+.nav a{color:#d7d0c2;padding:8px 0;transition:color .2s}
+.nav a:hover{color:var(--gold)}
+.nav a.home{background:var(--gold);color:var(--night);padding:9px 13px;font-weight:600}
+.nav a.home:hover{background:var(--ivory)}
+.tel-box{border-left:1px solid var(--line);padding-left:22px;text-align:right;flex:0 0 auto}
+.tel-box b{display:block;font:400 18px/1 "Cormorant Garamond",serif;letter-spacing:.08em;color:var(--ivory)}
+.tel-box span{display:block;font-size:9px;color:#a59e90;margin-top:4px}
+.mnav{display:none}
+@media(max-width:1100px){
+ .nav,.tel-box{display:none}
+ .mnav{display:block;margin-left:auto;position:relative}
+ .mnav summary{list-style:none;min-width:54px;height:34px;border:1px solid rgba(244,238,226,.35);display:grid;place-items:center;font-size:11px;color:var(--ivory)}
+ .mnav summary::-webkit-details-marker{display:none}
+ .mnav[open] summary{background:var(--gold);color:var(--night);border-color:var(--gold)}
+ .mnav nav{position:absolute;right:0;top:44px;width:210px;background:var(--night2);border:1px solid var(--line);padding:4px 16px;display:grid;z-index:50}
+ .mnav nav a{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px;color:#ded7c9}
+ .mnav nav a:first-child{color:var(--gold);font-weight:600}
+}
+/* 首屏幻灯 */
+.hero{position:relative;height:100vh;height:100svh;min-height:720px;overflow:hidden;background:var(--night);color:var(--ivory)}
+.slides,.slide,.veil{position:absolute;inset:0}
+.slide{opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 1s ease}
+.slide.on{opacity:1;visibility:visible}
+.slide img{position:absolute;inset:0;filter:saturate(.78) contrast(1.06) brightness(.78)}
+.slide.on img{animation:ken 7.5s ease-out forwards}
+@keyframes ken{from{transform:scale(1.07)}to{transform:scale(1)}}
+.veil{background:linear-gradient(90deg,rgba(6,20,16,.97) 0%,rgba(6,20,16,.84) 40%,rgba(6,20,16,.3) 78%,rgba(6,20,16,.55) 100%),linear-gradient(0deg,rgba(6,20,16,.92) 0%,rgba(6,20,16,0) 42%)}
+.s-copy{position:absolute;left:0;right:0;bottom:clamp(112px,14vh,150px);z-index:12;pointer-events:none}
+.s-copy .eyebrow{color:var(--gold);margin-bottom:17px}
+.s-copy .eyebrow b{display:inline-block;margin-right:13px;font-family:"Cormorant Garamond",serif;font-size:15px;font-weight:400}
+.s-title{font-family:"Noto Serif SC",serif;font-size:clamp(46px,5.2vw,74px);font-weight:600;line-height:1.08;letter-spacing:.01em;margin-bottom:20px;max-width:680px}
+.s-title em{font-style:normal;color:var(--gold)}
+.s-p{max-width:470px;font-size:13px;line-height:1.95;color:#cfc8ba;margin-bottom:28px;pointer-events:auto}
+.s-act{display:flex;align-items:center;gap:20px;pointer-events:auto}
+.gbtn{display:inline-flex;align-items:center;gap:18px;border:1px solid var(--gold);color:var(--gold);padding:12px 18px;font-size:12px;letter-spacing:.06em;transition:.2s}
+.gbtn:hover{background:var(--gold);color:var(--night)}
+.s-call{font:400 18px/1 "Cormorant Garamond",serif;letter-spacing:.06em;color:var(--ivory)}
+.hero-thumbs{position:absolute;right:26px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:8px}
+.thumb{width:96px;height:60px;border:1px solid rgba(244,238,226,.24);position:relative;overflow:hidden;padding:0;transition:border-color .2s}
+.thumb img{filter:brightness(.62) saturate(.8)}
+.thumb span{position:absolute;left:6px;bottom:3px;z-index:2;font:400 11px/1 "Cormorant Garamond",serif;letter-spacing:.1em;color:#fff}
+.thumb .bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);z-index:2}
+.thumb.on{border-color:var(--gold)}
+.thumb.on .bar{animation:fill 6s linear forwards}
+@keyframes fill{to{width:100%}}
+.hero-foot{position:absolute;left:0;right:0;bottom:24px;z-index:20;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(244,238,226,.22);padding-top:13px}
+.counter{display:flex;align-items:center;gap:10px;font:400 11px/1 "Cormorant Garamond",serif;letter-spacing:.12em;color:#b9b1a1}
+.counter b{font-size:22px;font-weight:500;color:var(--ivory)}
+.counter i{display:block;width:44px;height:1px;background:rgba(244,238,226,.4)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:34px;height:34px;border:1px solid rgba(244,238,226,.32);color:var(--ivory);font-size:13px;transition:.2s}
+.arrows button:hover{background:var(--gold);color:var(--night);border-color:var(--gold)}
+@media(max-width:900px){
+ .wrap{width:calc(100% - 40px)}
+ .hero{min-height:740px}
+ .s-copy{bottom:156px}
+ .s-title{font-size:clamp(42px,11vw,56px)}
+ .s-p{font-size:12px;max-width:390px;margin-bottom:20px}
+ .s-act{gap:14px}
+ .hero-thumbs{left:50%;right:auto;top:auto;bottom:64px;transform:translateX(-50%);flex-direction:row;gap:6px}
+ .thumb{width:49px;height:34px}
+ .thumb span{font-size:9px;left:4px}
+ .hero-foot{bottom:18px}
+ .hd-in{height:76px}
+ .logo i{width:32px;height:32px;font-size:16px}
+ .logo b{font-size:18px}
+}
+/* 通用栏目 */
+.sec{padding:clamp(70px,8vw,112px) 0}
+.head{display:grid;grid-template-columns:1fr 350px;gap:32px;align-items:end;border-top:1px solid rgba(10,26,22,.2);padding-top:14px}
+.head h2{font-family:"Noto Serif SC",serif;font-size:clamp(34px,3.8vw,52px);font-weight:600;line-height:1.18;letter-spacing:.01em;margin-top:14px}
+.head h2 em{font-style:normal;color:var(--gold2)}
+.head p{font-size:11.5px;line-height:1.95;color:#6e685d;margin-bottom:2px}
+.dark .head{border-color:var(--line)}
+.dark .eyebrow{color:var(--gold)}
+.dark .head h2{color:var(--ivory)}
+.dark .head h2 em{color:var(--gold)}
+.dark .head p{color:#b7afa1}
+@media(max-width:900px){.head{grid-template-columns:1fr;gap:16px}.head p{max-width:420px}}
+/* 业务 */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border-top:1px solid rgba(10,26,22,.2)}
+.svc{display:grid;grid-template-columns:50px 1fr;gap:22px;padding:32px 34px 30px;border-bottom:1px solid rgba(10,26,22,.18);transition:background .25s,color .25s}
+.svc:nth-child(odd){border-right:1px solid rgba(10,26,22,.18)}
+.svc:hover{background:var(--night);color:var(--ivory)}
+.svc .no{font:400 27px/1 "Cormorant Garamond",serif;color:var(--gold2)}
+.svc:hover .no{color:var(--gold)}
+.svc h3{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;margin-bottom:9px}
+.svc p{font-size:11.5px;line-height:1.9;color:#6e685d;max-width:440px}
+.svc:hover p{color:#c3bbac}
+.svc .more{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:.14em;color:var(--gold2)}
+.svc:hover .more{color:var(--gold)}
+@media(max-width:900px){
+ .svc-grid{grid-template-columns:1fr;margin-top:32px}
+ .svc{border-right:0!important;padding:24px 0;grid-template-columns:38px 1fr;gap:14px}
+ .svc h3{font-size:19px}
+}
+/* 案例 */
+.work{background:var(--night);color:var(--ivory)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px;margin-top:46px}
+.gcard{position:relative;display:block;overflow:hidden;background:#14251f}
+.gcard img{transition:transform .7s ease;filter:saturate(.86) contrast(1.06)}
+.gcard:hover img{transform:scale(1.035)}
+.gcard::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,16,13,.9) 0%,rgba(5,16,13,.15) 58%,transparent 100%)}
+.g1{grid-column:span 7;grid-row:span 4}
+.g2,.g3{grid-column:span 5;grid-row:span 2}
+.gno{position:absolute;left:18px;top:13px;z-index:2;font:400 30px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.gcap{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.gcap span{font:400 9px/1 "Cormorant Garamond",serif;letter-spacing:.18em;color:var(--gold)}
+.gcap h3{font-family:"Noto Serif SC",serif;font-size:clamp(20px,1.8vw,27px);font-weight:600;margin:6px 0 8px}
+.gcap p{font-size:10px;line-height:1.6;color:#c8c0b2}
+@media(max-width:980px){
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:12px;margin-top:30px}
+ .g1,.g2{grid-column:auto;grid-row:auto;aspect-ratio:3/4}
+ .g3{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}
+ .gcap h3{font-size:22px}
+}
+/* 物料 */
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px;margin-top:44px}
+.prod{padding-top:14px;border-top:1px solid rgba(10,26,22,.2)}
+.prod .pic{aspect-ratio:4/3;overflow:hidden;margin-bottom:13px;background:#e3dccf}
+.prod img{transition:transform .6s ease;filter:saturate(.85) contrast(1.04)}
+.prod:hover img{transform:scale(1.035)}
+.prod .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.prod h3{font-family:"Noto Serif SC",serif;font-size:17px;font-weight:600}
+.prod .no{font:400 11px/1 "Cormorant Garamond",serif;color:var(--gold2)}
+.prod p{font-size:10px;line-height:1.7;color:#6e685d;margin-top:5px}
+@media(max-width:900px){.p-grid{grid-template-columns:1fr 1fr;gap:22px 14px}.prod h3{font-size:15px}}
+/* 流程 */
+.process{background:var(--night);color:var(--ivory)}
+.p-grid2{display:grid;grid-template-columns:4.6fr 7.4fr;gap:clamp(30px,6vw,80px);margin-top:46px;align-items:start}
+.p-left{position:sticky;top:40px}
+.p-left p{font-size:11.5px;line-height:1.95;color:#b7afa1;max-width:330px;margin-top:20px}
+.p-left .mark{display:inline-block;margin-top:28px;font:400 52px/1 "Cormorant Garamond",serif;color:transparent;-webkit-text-stroke:1px rgba(201,164,106,.65);letter-spacing:.06em}
+.steps{border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}
+.step b{font:400 28px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.step h3{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:600;margin-bottom:6px}
+.step p{font-size:11px;line-height:1.85;color:#b7afa1}
+@media(max-width:900px){.p-grid2{grid-template-columns:1fr;gap:26px}.p-left{position:static}.p-left .mark{display:none}.step{grid-template-columns:44px 1fr;gap:12px;padding:18px 0}}
+/* 常识 */
+.arts{margin-top:36px;border-top:1px solid rgba(10,26,22,.2)}
+.art{border-bottom:1px solid rgba(10,26,22,.18)}
+.art summary{list-style:none;display:grid;grid-template-columns:52px minmax(0,1fr) 250px 24px;gap:20px;align-items:start;padding:24px 0;cursor:pointer}
+.art summary::-webkit-details-marker{display:none}
+.art .no{font:400 17px/1 "Cormorant Garamond",serif;color:var(--gold2);padding-top:6px}
+.art h3{font-family:"Noto Serif SC",serif;font-size:clamp(19px,1.9vw,25px);font-weight:600;line-height:1.45}
+.art .ex{font-size:11px;line-height:1.8;color:#6e685d;padding-top:5px}
+.art .plus{font:300 24px/1 "Cormorant Garamond",serif;color:var(--gold2);padding-top:2px;transition:transform .2s}
+.art[open] .plus{transform:rotate(45deg)}
+.art[open] summary{padding-bottom:10px}
+.abody{max-width:820px;padding:0 20px 24px 72px;font-size:12px;line-height:2;color:#5f5a50}
+.abody p+p{margin-top:8px}
+@media(max-width:900px){.art summary{grid-template-columns:32px 1fr 22px;gap:12px}.art .ex{display:none}.abody{padding:0 0 20px 44px;font-size:11.5px}}
+/* 到店 */
+.cta{background:var(--night);color:var(--ivory);padding:clamp(64px,8vw,112px) 0;border-top:1px solid var(--line)}
+.cta-in{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(30px,6vw,80px);align-items:end}
+.cta .eyebrow{color:var(--gold);margin-bottom:16px}
+.cta h2{font-family:"Noto Serif SC",serif;font-size:clamp(44px,5.6vw,72px);font-weight:600;line-height:1.08}
+.cta h2 em{font-style:normal;color:var(--gold)}
+.cta .sub{font-size:11.5px;line-height:1.95;color:#b7afa1;max-width:420px;margin-top:18px}
+.cta .gbtn{background:var(--gold);color:var(--night);margin-top:26px;border-color:var(--gold);font-weight:600}
+.cta .gbtn:hover{background:var(--ivory);border-color:var(--ivory)}
+.info{border:1px solid rgba(201,164,106,.55);padding:26px}
+.info span{display:block;font:400 10px/1 "Cormorant Garamond",serif;letter-spacing:.22em;color:var(--gold);margin-bottom:12px}
+.info b{display:block;font-family:"Noto Serif SC",serif;font-size:15px;font-weight:600;line-height:1.6;margin-bottom:10px}
+.info p{font-size:11px;line-height:1.9;color:#b7afa1}
+@media(max-width:900px){.cta-in{grid-template-columns:1fr}.cta h2{font-size:clamp(40px,11vw,56px)}.info{padding:18px}}
+/* 页脚 */
+.ft{background:var(--night2);color:var(--ivory);padding:52px 0 24px;border-top:1px solid rgba(201,164,106,.4)}
+.ft-top{display:grid;grid-template-columns:1.5fr .8fr .8fr 1.2fr;gap:30px}
+.ft-brand b{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:600;letter-spacing:.08em}
+.ft-brand p{font-size:10px;line-height:1.9;color:#aaa294;margin-top:10px}
+.ft h4{font:400 10px/1 "Cormorant Garamond",serif;letter-spacing:.2em;color:var(--gold);margin-bottom:10px}
+.ft li a{font-size:11px;line-height:2.05;color:#c6bfb1}
+.ft li a:hover{color:var(--gold)}
+.ft-links{display:flex;flex-wrap:wrap;gap:6px 18px;border-top:1px solid var(--line);margin-top:34px;padding-top:15px;font-size:9.5px;color:#9c9589}
+.ft-links b{font-weight:400;color:var(--gold);letter-spacing:.12em}
+.ft-links a:hover{color:var(--ivory)}
+.ft-btm{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:22px;font-size:9px;color:#827c72}
+@media(max-width:900px){.ft-top{grid-template-columns:1fr 1fr}.ft-brand{grid-column:1/-1}.ft-top>div:nth-child(4){grid-column:1/-1}.ft{padding-top:38px}.ft-links{flex-wrap:nowrap;overflow-x:auto;gap:14px;padding-bottom:8px}.ft-links b,.ft-links a{white-space:nowrap}.ft-links::-webkit-scrollbar{display:none}}
+</style>
+<link rel="stylesheet" href="css/chrome.css">
 </head>
-<body>
-  <main>
-    <h1 class="domain">lxlyx99.cn</h1>
-    <div class="divider"></div>
-    <p class="tagline">欢迎访问</p>
-  </main>
+<body class="home-page">
+<!-- 顶部 -->
+<header class="hd">
+ <div class="wrap hd-in">
+  <a class="logo" href="index.html" aria-label="舜王广告·双桥 网站首页"><i>舜</i><div><b>舜王广告·双桥</b><span>CHENGDU / SIGN · LIGHT · PRINT</span></div></a>
+  <nav class="nav">
+   <a class="home" href="index.html">网站首页</a>
+   <a href="sign.html">广告工程</a>
+   <a href="lighting.html">亮化工程</a>
+   <a href="print.html">印刷物料</a>
+   <a href="design.html">设计服务</a>
+   <a href="digital.html">网络营销</a>
+   <a href="events.html">活动策划</a>
+   <a href="cases.html">案例</a>
+   <a href="news.html">资讯</a>
+   <a href="contact.html">联系</a>
+  </nav>
+  <details class="mnav">
+   <summary>菜单</summary>
+   <nav><a href="index.html">网站首页</a><a href="sign.html">广告工程</a><a href="lighting.html">亮化工程</a><a href="print.html">印刷物料</a><a href="design.html">设计服务</a><a href="digital.html">网络营销</a><a href="events.html">活动策划</a><a href="cases.html">案例</a><a href="news.html">资讯</a><a href="contact.html">联系</a></nav>
+  </details>
+  <a class="tel-box" href="tel:4009990004"><b>400-999-0004</b><span>09:00—20:00 / 双桥路171号</span></a>
+ </div>
+</header>
 
-  <footer>
-    版权所有 © 2026 成都舜王科技有限公司互联网事业部
-  </footer>
+<!-- 首屏：5 屏自动幻灯 -->
+<section class="hero" id="home">
+ <div class="slides">
+  <article class="slide on" aria-hidden="false">
+   <img src="assets/hero.jpg" alt="沙竹居日式小酒馆木作门头夜景">
+   <div class="veil"></div>
+   <div class="wrap s-copy">
+    <p class="eyebrow"><b>01</b>门头招牌 / SIGN</p>
+    <h1 class="s-title">夜色里，<br><em>先看见你。</em></h1>
+    <p class="s-p">木作、背光字、檐口灯带。先量立面，再定字高；站在马路对面看一眼，确认不刺眼、不发灰，再验收。</p>
+    <div class="s-act"><a class="gbtn" href="cases.html">看这个现场 <span>→</span></a><a class="s-call" href="tel:4009990004">400 999 0004</a></div>
+   </div>
+  </article>
+  <article class="slide" aria-hidden="true">
+   <img src="assets/work-light.jpg" alt="写字楼整层亮化夜景">
+   <div class="veil"></div>
+   <div class="wrap s-copy">
+    <p class="eyebrow"><b>02</b>楼体亮化 / LIGHT</p>
+    <h2 class="s-title">一栋楼，<br><em>亮得克制。</em></h2>
+    <p class="s-p">洗墙、轮廓、点光分层排。玻璃幕墙不能打太亮，灯退到窗台后面，色温压到 4000K，楼下走的人不刺眼。</p>
+    <div class="s-act"><a class="gbtn" href="cases.html">看这个现场 <span>→</span></a><a class="s-call" href="tel:4009990004">400 999 0004</a></div>
+   </div>
+  </article>
+  <article class="slide" aria-hidden="true">
+   <img src="assets/work-print.jpg" alt="画册锁线胶装成品">
+   <div class="veil"></div>
+   <div class="wrap s-copy">
+    <p class="eyebrow"><b>03</b>印刷物料 / PRINT</p>
+    <h2 class="s-title">纸上的颜色，<br><em>也要算准。</em></h2>
+    <p class="s-p">画册、单页、手提袋。纸张、色差、装订方式先说清；打样确认再开印，不让屏幕上的蓝和纸上的蓝打架。</p>
+    <div class="s-act"><a class="gbtn" href="products.html">看物料清单 <span>→</span></a><a class="s-call" href="tel:4009990004">400 999 0004</a></div>
+   </div>
+  </article>
+  <article class="slide" aria-hidden="true">
+   <img src="assets/svc-design.jpg" alt="设计物料与包装实拍">
+   <div class="veil"></div>
+   <div class="wrap s-copy">
+    <p class="eyebrow"><b>04</b>设计服务 / DESIGN</p>
+    <h2 class="s-title">好看之外，<br><em>还要能落地。</em></h2>
+    <p class="s-p">VI、包装、导视、活动主视觉。交付的不是一张图，是一套能交给制作方的规范：尺寸、字体、色值、最小间距。</p>
+    <div class="s-act"><a class="gbtn" href="services.html">看六条业务 <span>→</span></a><a class="s-call" href="tel:4009990004">400 999 0004</a></div>
+   </div>
+  </article>
+  <article class="slide" aria-hidden="true">
+   <img src="assets/svc-event.jpg" alt="活动执行现场">
+   <div class="veil"></div>
+   <div class="wrap s-copy">
+    <p class="eyebrow"><b>05</b>活动执行 / EVENT</p>
+    <h2 class="s-title">开业那天，<br><em>不能掉链子。</em></h2>
+    <p class="s-p">舞台、用电、人流、撤场时间，先写进执行表。开业当天少一个插头，整场都要停；先把电算够，再谈效果。</p>
+    <div class="s-act"><a class="gbtn" href="events.html">聊一场活动 <span>→</span></a><a class="s-call" href="tel:4009990004">400 999 0004</a></div>
+   </div>
+  </article>
+ </div>
+
+ <div class="hero-thumbs" aria-label="首屏幻灯切换">
+  <button class="thumb on" data-goto="0" aria-label="第1屏：门头招牌"><img src="assets/hero.jpg" alt=""><span>01</span><i class="bar"></i></button>
+  <button class="thumb" data-goto="1" aria-label="第2屏：楼体亮化"><img src="assets/work-light.jpg" alt=""><span>02</span><i class="bar"></i></button>
+  <button class="thumb" data-goto="2" aria-label="第3屏：印刷物料"><img src="assets/work-print.jpg" alt=""><span>03</span><i class="bar"></i></button>
+  <button class="thumb" data-goto="3" aria-label="第4屏：设计服务"><img src="assets/svc-design.jpg" alt=""><span>04</span><i class="bar"></i></button>
+  <button class="thumb" data-goto="4" aria-label="第5屏：活动执行"><img src="assets/svc-event.jpg" alt=""><span>05</span><i class="bar"></i></button>
+ </div>
+
+ <div class="wrap hero-foot">
+  <p class="counter"><b id="cur">01</b><span>/ 05</span><i></i><span>成都 · 双桥</span></p>
+  <div class="arrows"><button data-dir="-1" aria-label="上一屏">←</button><button data-dir="1" aria-label="下一屏">→</button></div>
+ </div>
+</section>
+
+<!-- 01 业务 -->
+<section class="sec services" id="services">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="eyebrow">01 / WHAT WE DO</p><h2>六条业务，<br><em>把一家店做完。</em></h2></div>
+   <p>门店要开、招牌要亮、画册要发、活动要落地。不按单项报价，先看你这家店缺哪一步，再把设计、制作、安装串起来。</p>
+  </div>
+  <div class="svc-grid">
+   <a class="svc" id="svc-sign" href="sign.html"><span class="no">01</span><div><h3>广告工程</h3><p>门头、灯箱、发光字。先定立面尺寸，再定字高和光衰；白天看收口，晚上看轮廓。</p><span class="more">看案例 →</span></div></a>
+   <a class="svc" id="svc-light" href="lighting.html"><span class="no">02</span><div><h3>亮化工程</h3><p>楼体、店招、景观。洗墙、轮廓、点光分层排，先控眩光再谈亮度，玻璃幕墙和住宅楼下做法不一样。</p><span class="more">看案例 →</span></div></a>
+   <a class="svc" id="svc-print" href="print.html"><span class="no">03</span><div><h3>印刷物料</h3><p>画册、单页、包装。纸张、色差、装订方式先打样；不让屏幕上的颜色，变成纸上的事故。</p><span class="more">看物料 →</span></div></a>
+   <a class="svc" id="svc-design" href="design.html"><span class="no">04</span><div><h3>设计服务</h3><p>VI、包装、导视。给一套能交给制作方的规范：尺寸、字体、色值、最小间距，而不是一张好看的图。</p><span class="more">看流程 →</span></div></a>
+   <a class="svc" id="svc-digital" href="digital.html"><span class="no">05</span><div><h3>网络营销</h3><p>网站、小程序、内容。标题、结构、打开速度，决定客户找不找得到你；先做能维护的站，再谈投放。</p><span class="more">看流程 →</span></div></a>
+   <a class="svc" id="svc-event" href="events.html"><span class="no">06</span><div><h3>活动策划</h3><p>开业、发布、周年庆。舞台、用电、人流、撤场时间先写进执行表；少一个插头，整场都要停。</p><span class="more">看流程 →</span></div></a>
+  </div>
+ </div>
+</section>
+
+<!-- 02 案例 -->
+<section class="sec work dark" id="work">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="eyebrow">02 / SELECTED WORK</p><h2>夜色，<br><em>是最好的验收灯。</em></h2></div>
+   <p>白天看材料收口，晚上看亮度、色差和眩光。照片保留真实色温，没有把暗部修亮。</p>
+  </div>
+  <div class="gallery">
+   <a class="gcard g1" href="contact.html">
+    <img src="assets/work-door.jpg" alt="螺家家螺蛳粉门店灯箱门头">
+    <span class="gno">01</span>
+    <div class="gcap"><span>门头 / 成都</span><h3>螺家家 · 螺蛳粉门店</h3><p>整面灯箱 + 背光字，四角不发暗 →</p></div>
+   </a>
+   <a class="gcard g2" href="contact.html">
+    <img src="assets/work-light.jpg" alt="写字楼外墙洗墙与轮廓亮化">
+    <span class="gno">02</span>
+    <div class="gcap"><span>亮化 / 4000K</span><h3>写字楼 · 整层亮化</h3><p>洗墙退到窗台后，楼下不刺眼 →</p></div>
+   </a>
+   <a class="gcard g3" href="contact.html">
+    <img src="assets/work-wall.jpg" alt="企业前台形象墙与背光字">
+    <span class="gno">03</span>
+    <div class="gcap"><span>形象墙 / 精工字</span><h3>企业前台 · 形象墙</h3><p>灯藏在字后，白天不露线 →</p></div>
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- 03 物料 -->
+<section class="sec materials" id="materials">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="eyebrow">03 / MATERIAL BOARD</p><h2>材料不写清，<br><em>报价就会变。</em></h2></div>
+   <p>同样叫“灯箱”，型材厚度、导光板、灯管排布不同，价格能差一倍。下面是我们常备的规格，到店可以直接看截面。</p>
+  </div>
+  <div class="p-grid">
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-lightbox.jpg" alt="超薄灯箱"></div><div class="row"><h3>超薄灯箱</h3><span class="no">01</span></div><p>铝型材 3cm / 侧发光 / 商场连廊</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-resin.jpg" alt="树脂发光字"></div><div class="row"><h3>树脂发光字</h3><span class="no">02</span></div><p>环氧灌封 / 笔画均匀 / 不露灯珠</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-steel.jpg" alt="不锈钢字"></div><div class="row"><h3>不锈钢字</h3><span class="no">03</span></div><p>1.2mm 拉丝或镜面 / 精工焊接</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-brochure.jpg" alt="画册印刷"></div><div class="row"><h3>画册印刷</h3><span class="no">04</span></div><p>157 或 200g 哑粉 / 锁线或胶装</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-bag.jpg" alt="手提袋"></div><div class="row"><h3>手提袋</h3><span class="no">05</span></div><p>牛皮或白卡 / 覆膜或 UV / 提手先测</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-wall.jpg" alt="前台形象墙"></div><div class="row"><h3>前台形象墙</h3><span class="no">06</span></div><p>精工字 + 背发光 / 墙先找平</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-flyer.jpg" alt="宣传单折页"></div><div class="row"><h3>宣传单 / 折页</h3><span class="no">07</span></div><p>双面四色 / 折法先定 / 出血 3mm</p></a>
+   <a class="prod" href="contact.html"><div class="pic"><img src="assets/p-fabric.jpg" alt="拉布灯箱"></div><div class="row"><h3>拉布灯箱</h3><span class="no">08</span></div><p>软膜或刀刮布 / 四周绷紧 / 分区布灯</p></a>
+  </div>
+ </div>
+</section>
+
+<!-- 04 流程 -->
+<section class="sec process dark" id="process">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="eyebrow">04 / HOW IT RUNS</p><h2>五步，<br><em>从量尺到亮灯。</em></h2></div>
+   <p>每一步都有交付物：尺寸图、报价单、预亮照片、验收记录。口头说好的，最后都要落到纸上。</p>
+  </div>
+  <div class="p-grid2">
+   <div class="p-left">
+    <p style="margin-top:0">不带图也能来，带一张门头照片更快。先看材料、看字壳、看纸张，合适再下单。</p>
+    <span class="mark">05 STEPS</span>
+   </div>
+   <div class="steps">
+    <div class="step"><b>01</b><div><h3>到店看样</h3><p>看型材截面、字壳、纸张和画册装订，先确认材料，再谈做法。</p></div></div>
+    <div class="step"><b>02</b><div><h3>现场量尺</h3><p>门头立面、墙体结构、电源位置、消防设施，一次测全。</p></div></div>
+    <div class="step"><b>03</b><div><h3>出图报价</h3><p>尺寸、材料、工艺、工期、含不含安装，逐项写进报价单，不用“现场再说”。</p></div></div>
+    <div class="step"><b>04</b><div><h3>厂内预亮</h3><p>先拼装、先亮灯，确认色差和拼缝，再安排夜间进场，少扰民。</p></div></div>
+    <div class="step"><b>05</b><div><h3>夜间验收</h3><p>开灯看均匀度、色差、眩光，拍远景和近景留档，签字后再付尾款。</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 05 常识 -->
+<section class="sec notes" id="notes">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="eyebrow">05 / FIELD NOTES</p><h2>先弄明白，<br><em>再签字。</em></h2></div>
+   <p>不绕术语，只讲现场会遇到的坑。点开每一条看完整回答，都是一线做出来的经验。</p>
+  </div>
+  <div class="arts">
+   <details class="art">
+    <summary><span class="no">01</span><h3>招牌字高，按视距算，不按心情算。</h3><span class="ex">远看 15 米，字高至少 60cm；门头窄，先减字数。</span><span class="plus">+</span></summary>
+    <div class="abody"><p>先量门洞可用宽度，减去两侧留边，得到招牌的最大画幅。步行街 3—5 米视距，字高做到 30—40cm；马路对面 15 米视距，字高至少 60cm 起。</p><p>门头窄、字又密，会把字压扁。宁可减少字数，也不要缩小字高。侧招只放店名或一个品类词，远看才认得出。</p></div>
+   </details>
+   <details class="art">
+    <summary><span class="no">02</span><h3>灯箱发灰，先查透光率，不是先换灯。</h3><span class="ex">面罩、灯距、导光板，三样里先找短板。</span><span class="plus">+</span></summary>
+    <div class="abody"><p>发灰通常不是灯不够亮，而是光出不来。面罩透光率低、灯管离画面太远、导光板太薄，都会让画面变成一层灰雾。</p><p>先确认面罩是不是灯箱专用，再让灯管间距控制在 8—10cm，导光板按画面尺寸选厚度。装完拍一张白底画面，看四角和中间亮度差，超过 20% 就要返工。</p></div>
+   </details>
+   <details class="art">
+    <summary><span class="no">03</span><h3>开业活动，先算电，再定舞台。</h3><span class="ex">回路、漏保、总功率，先写进执行表。</span><span class="plus">+</span></summary>
+    <div class="abody"><p>舞台可以缩，电不能临时拉。先统计音响、灯光、屏幕、冰柜的总功率，确认现场有没有独立回路和漏保，再定舞台位置。</p><p>人流走向决定签到台、赠品台和拍照区放哪。三个点放在同一条动线上，开业当天才不会全挤在门口。</p></div>
+   </details>
+  </div>
+ </div>
+</section>
+
+<!-- 06 到店 -->
+<section class="cta" id="contact">
+ <div class="wrap cta-in">
+  <div>
+   <p class="eyebrow">06 / COME BY</p>
+   <h2>来店里，<br><em>看一眼真材料。</em></h2>
+   <p class="sub">不带图也能来，带一张门头照片更快。现场看型材、看字壳、看画册纸张，合适再下单。</p>
+   <a class="gbtn" href="tel:4009990004">打电话约到店 <span>400-999-0004</span></a>
+  </div>
+  <div class="info">
+   <span>SHUANGQIAO / CHENGDU</span>
+   <b>成都市成华区双桥路171号附7号商铺</b>
+   <p>周一至周日 09:00—20:00<br>业务 400-999-0004<br>售后 135-5025-3625</p>
+  </div>
+ </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="ft">
+ <div class="wrap">
+  <div class="ft-top">
+   <div class="ft-brand"><b>舜王广告·双桥</b><p>成都市成华区双桥路171号附7号商铺<br>门头 / 灯箱 / 发光字 / 亮化 / 印刷 / 设计 / 数字 / 活动</p></div>
+   <div><h4>BUSINESS</h4><ul><li><a href="sign.html">广告工程</a></li><li><a href="lighting.html">亮化工程</a></li><li><a href="print.html">印刷物料</a></li><li><a href="design.html">设计服务</a></li><li><a href="digital.html">网络营销</a></li><li><a href="events.html">活动策划</a></li></ul></div>
+   <div><h4>KNOW</h4><ul><li><a href="index.html">网站首页</a></li><li><a href="cases.html">案例现场</a></li><li><a href="news-tips.html">制作常识</a></li><li><a href="process.html">制作流程</a></li><li><a href="contact.html">到店联系</a></li></ul></div>
+   <div><h4>FILING</h4><ul><li>蜀ICP备16023211号</li><li>增值电信业务经营许可证：川B2-20240767</li><li>作品登记：川作登字-2019-F-00037252</li><li>川公网安备51010802000011</li></ul></div>
+  </div>
+  <div class="ft-links"><b>友情链接 / LINKS</b>
+   <a href="https://www.site.shunking.cn/" target="_blank" rel="noopener">舜王建站</a>
+   <a href="https://www.swtx.shunking.cn/" target="_blank" rel="noopener">舜王通信</a>
+   <a href="https://www.swcy.shunking.cn/" target="_blank" rel="noopener">舜王彩印</a>
+   <a href="http://www.vi028.cn/" target="_blank" rel="noopener">红舟设计工作室</a>
+   <a href="http://www.t400.cc/" target="_blank" rel="noopener">T400.CC</a>
+   <a href="https://www.cdswgg.cn/" target="_blank" rel="noopener">舜王广告</a>
+   <a href="http://west.dfco.cn/" target="_blank" rel="noopener">舜王互联</a>
+   <a href="http://www.ncoe.cn/" target="_blank" rel="noopener">鸿扬网络</a>
+  </div>
+  <div class="ft-btm"><span>© 2026 成都舜王科技有限公司综合业务部</span><span>开发与运维：成都舜王科技有限公司互联网事业部</span></div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var slides=[].slice.call(document.querySelectorAll('.slide')),
+     thumbs=[].slice.call(document.querySelectorAll('.thumb')),
+     cur=document.getElementById('cur'),
+     idx=0,timer;
+ function show(n){
+  idx=(n+slides.length)%slides.length;
+  slides.forEach(function(s,i){s.className='slide'+(i===idx?' on':'');s.setAttribute('aria-hidden',i===idx?'false':'true');});
+  thumbs.forEach(function(t,i){t.className='thumb'+(i===idx?' on':'');});
+  cur.textContent=('0'+(idx+1)).slice(-2);
+  clearInterval(timer);
+  timer=setInterval(function(){show(idx+1);},6000);
+ }
+ thumbs.forEach(function(t){t.addEventListener('click',function(){show(Number(t.dataset.goto));});});
+ document.querySelectorAll('[data-dir]').forEach(function(b){b.addEventListener('click',function(){show(idx+Number(b.dataset.dir));});});
+ show(0);
+ document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.mnav').open=false;});});
+})();
+</script>
 </body>
 </html>
+
+
